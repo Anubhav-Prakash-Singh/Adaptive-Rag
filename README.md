@@ -257,7 +257,7 @@ Form Data:
 
 ```bash
 # Clone the repository
-git clone https://github.com/dhruvsinghal09/Adaptive-Rag.git
+git clone https://github.com/Anubhav-Prakash-Singh/Adaptive-Rag.git
 cd AdaptiveRag
 
 # Create virtual environment
@@ -535,9 +535,10 @@ A: Yes, remove Tavily dependency. Queries will use index or general LLM only.
 ## 💬 Support & Contact
 
 For issues, questions, or suggestions:
-- Open an [Issue](https://github.com/dhruvsinghal09/Adaptive-Rag/issues)
-- Check existing documentation
-- Review the code comments
+
+- Open an Issue in this repository.
+- Feel free to contribute through Pull Requests.
+- Review the documentation before creating an issue.
 
 ---
 
@@ -560,9 +561,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Dhruv Singhal**
-- GitHub: [@dhruvsinghal09](https://github.com/dhruvsinghal09)
-- Project: [Adaptive RAG](https://github.com/dhruvsinghal09/Adaptive-Rag)
+**Anubhav Prakash Singh**
+
+- GitHub: https://github.com/Anubhav-Prakash-Singh
+- Repository: https://github.com/Anubhav-Prakash-Singh/Adaptive-Rag
 
 ---
 
